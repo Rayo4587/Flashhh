@@ -1,0 +1,127 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,3.2,2.2,2,90,90,520,1
+Style: Hook,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H38141414,&H00000000,0,0,0,0,100,100,0,0,3,20,0,8,90,90,290,1
+Style: Big,Montserrat ExtraBold,84,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,4,3,5,80,80,0,1
+Style: Tag,Montserrat SemiBold,28,&H00FFFFFF,&H00FFFFFF,&H38141414,&H00000000,0,0,0,0,100,100,5,0,3,12,0,8,90,90,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.15,0:00:03.40,Hook,,0,0,0,,{\fad(220,260)}¿Cuándo se enseña\Na competir?
+Dialogue: 2,0:00:00.15,0:00:03.40,Tag,,0,0,0,,{\fad(220,260)}EDUMENTE · CON LIZZY CARDONA
+Dialogue: 1,0:00:00.12,0:00:00.72,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} qué momento
+Dialogue: 1,0:00:00.72,0:00:00.86,Sub,,0,0,0,,en {\c&H005CD4FF}qué{\c&H00FFFFFF&} momento
+Dialogue: 1,0:00:00.86,0:00:01.30,Sub,,0,0,0,,en qué {\c&H005CD4FF}momento{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.30,0:00:01.60,Sub,,0,0,0,,{\c&H005CD4FF}vamos{\c&H00FFFFFF&} a enseñarle
+Dialogue: 1,0:00:01.60,0:00:01.74,Sub,,0,0,0,,vamos {\c&H005CD4FF}a{\c&H00FFFFFF&} enseñarle
+Dialogue: 1,0:00:01.74,0:00:02.30,Sub,,0,0,0,,vamos a {\c&H005CD4FF}enseñarle{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.30,0:00:02.90,Sub,,0,0,0,,{\c&H005CD4FF}al{\c&H00FFFFFF&} deportista,
+Dialogue: 1,0:00:02.90,0:00:03.56,Sub,,0,0,0,,al {\c&H005CD4FF}deportista,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.56,0:00:03.66,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} qué categoría
+Dialogue: 1,0:00:03.66,0:00:03.76,Sub,,0,0,0,,en {\c&H005CD4FF}qué{\c&H00FFFFFF&} categoría
+Dialogue: 1,0:00:03.76,0:00:04.38,Sub,,0,0,0,,en qué {\c&H005CD4FF}categoría{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.38,0:00:04.50,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} qué procesos
+Dialogue: 1,0:00:04.50,0:00:04.62,Sub,,0,0,0,,en {\c&H005CD4FF}qué{\c&H00FFFFFF&} procesos
+Dialogue: 1,0:00:04.62,0:00:05.00,Sub,,0,0,0,,en qué {\c&H005CD4FF}procesos{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.00,0:00:05.12,Sub,,0,0,0,,{\c&H005CD4FF}le{\c&H00FFFFFF&} vamos a
+Dialogue: 1,0:00:05.12,0:00:05.26,Sub,,0,0,0,,le {\c&H005CD4FF}vamos{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:05.26,0:00:05.32,Sub,,0,0,0,,le vamos {\c&H005CD4FF}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.32,0:00:05.56,Sub,,0,0,0,,{\c&H005CD4FF}enseñar{\c&H00FFFFFF&} al deportista
+Dialogue: 1,0:00:05.56,0:00:05.68,Sub,,0,0,0,,enseñar {\c&H005CD4FF}al{\c&H00FFFFFF&} deportista
+Dialogue: 1,0:00:05.68,0:00:06.16,Sub,,0,0,0,,enseñar al {\c&H005CD4FF}deportista{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.16,0:00:06.58,Sub,,0,0,0,,{\c&H005CD4FF}a{\c&H00FFFFFF&} tener mentalidad
+Dialogue: 1,0:00:06.58,0:00:06.78,Sub,,0,0,0,,a {\c&H005CD4FF}tener{\c&H00FFFFFF&} mentalidad
+Dialogue: 1,0:00:06.78,0:00:07.18,Sub,,0,0,0,,a tener {\c&H005CD4FF}mentalidad{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.18,0:00:07.31,Sub,,0,0,0,,{\c&H005CD4FF}ganadora,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.31,0:00:07.91,Sub,,0,0,0,,{\c&H005CD4FF}Entonces{\c&H00FFFFFF&} yo ahí
+Dialogue: 1,0:00:07.91,0:00:08.17,Sub,,0,0,0,,Entonces {\c&H005CD4FF}yo{\c&H00FFFFFF&} ahí
+Dialogue: 1,0:00:08.17,0:00:08.37,Sub,,0,0,0,,Entonces yo {\c&H005CD4FF}ahí{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.37,0:00:08.65,Sub,,0,0,0,,{\c&H005CD4FF}entro{\c&H00FFFFFF&} como en
+Dialogue: 1,0:00:08.65,0:00:08.89,Sub,,0,0,0,,entro {\c&H005CD4FF}como{\c&H00FFFFFF&} en
+Dialogue: 1,0:00:08.89,0:00:10.43,Sub,,0,0,0,,entro como {\c&H005CD4FF}en{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.43,0:00:11.15,Sub,,0,0,0,,{\c&H005CD4FF}un{\c&H00FFFFFF&} choque,
+Dialogue: 1,0:00:11.15,0:00:11.63,Sub,,0,0,0,,un {\c&H005CD4FF}choque,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.67,0:00:11.83,Sub,,0,0,0,,{\c&H005CD4FF}porque{\c&H00FFFFFF&} yo digo,
+Dialogue: 1,0:00:11.83,0:00:12.01,Sub,,0,0,0,,porque {\c&H005CD4FF}yo{\c&H00FFFFFF&} digo,
+Dialogue: 1,0:00:12.01,0:00:12.33,Sub,,0,0,0,,porque yo {\c&H005CD4FF}digo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.35,0:00:12.61,Sub,,0,0,0,,{\c&H005CD4FF}sí,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.43,0:00:13.77,Sub,,0,0,0,,{\c&H005CD4FF}a{\c&H00FFFFFF&} mí me
+Dialogue: 1,0:00:13.77,0:00:13.83,Sub,,0,0,0,,a {\c&H005CD4FF}mí{\c&H00FFFFFF&} me
+Dialogue: 1,0:00:13.83,0:00:13.95,Sub,,0,0,0,,a mí {\c&H005CD4FF}me{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.95,0:00:14.33,Sub,,0,0,0,,{\c&H005CD4FF}gustaría{\c&H00FFFFFF&} siempre
+Dialogue: 1,0:00:14.33,0:00:14.99,Sub,,0,0,0,,gustaría {\c&H005CD4FF}siempre{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.99,0:00:15.19,Sub,,0,0,0,,{\c&H005CD4FF}desde{\c&H00FFFFFF&} pequeño decirle
+Dialogue: 1,0:00:15.19,0:00:15.57,Sub,,0,0,0,,desde {\c&H005CD4FF}pequeño{\c&H00FFFFFF&} decirle
+Dialogue: 1,0:00:15.57,0:00:15.97,Sub,,0,0,0,,desde pequeño {\c&H005CD4FF}decirle{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.97,0:00:16.09,Sub,,0,0,0,,{\c&H005CD4FF}a{\c&H00FFFFFF&} mi hijo,
+Dialogue: 1,0:00:16.09,0:00:16.25,Sub,,0,0,0,,a {\c&H005CD4FF}mi{\c&H00FFFFFF&} hijo,
+Dialogue: 1,0:00:16.25,0:00:16.45,Sub,,0,0,0,,a mi {\c&H005CD4FF}hijo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.57,0:00:16.67,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} es lo
+Dialogue: 1,0:00:16.67,0:00:16.87,Sub,,0,0,0,,y {\c&H005CD4FF}es{\c&H00FFFFFF&} lo
+Dialogue: 1,0:00:16.87,0:00:16.95,Sub,,0,0,0,,y es {\c&H005CD4FF}lo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.95,0:00:17.05,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} procuro hacer,
+Dialogue: 1,0:00:17.05,0:00:17.39,Sub,,0,0,0,,que {\c&H005CD4FF}procuro{\c&H00FFFFFF&} hacer,
+Dialogue: 1,0:00:17.39,0:00:17.67,Sub,,0,0,0,,que procuro {\c&H005CD4FF}hacer,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.67,0:00:18.59,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} lo que
+Dialogue: 1,0:00:18.59,0:00:19.27,Sub,,0,0,0,,que {\c&H005CD4FF}lo{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:19.27,0:00:19.41,Sub,,0,0,0,,que lo {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.41,0:00:19.75,Sub,,0,0,0,,{\c&H005CD4FF}dicen{\c&H00FFFFFF&} no importa
+Dialogue: 1,0:00:19.75,0:00:19.89,Sub,,0,0,0,,dicen {\c&H005CD4FF}no{\c&H00FFFFFF&} importa
+Dialogue: 1,0:00:19.89,0:00:20.17,Sub,,0,0,0,,dicen no {\c&H005CD4FF}importa{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.17,0:00:20.31,Sub,,0,0,0,,{\c&H005CD4FF}el{\c&H00FFFFFF&} resultado no
+Dialogue: 1,0:00:20.31,0:00:20.83,Sub,,0,0,0,,el {\c&H005CD4FF}resultado{\c&H00FFFFFF&} no
+Dialogue: 1,0:00:20.83,0:00:21.51,Sub,,0,0,0,,el resultado {\c&H005CD4FF}no{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.51,0:00:22.01,Sub,,0,0,0,,{\c&H005CD4FF}importa{\c&H00FFFFFF&} lo que
+Dialogue: 1,0:00:22.01,0:00:22.85,Sub,,0,0,0,,importa {\c&H005CD4FF}lo{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:22.85,0:00:22.95,Sub,,0,0,0,,importa lo {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.97,0:00:23.31,Sub,,0,0,0,,{\c&H005CD4FF}pase{\c&H00FFFFFF&} yo voy
+Dialogue: 1,0:00:23.31,0:00:23.51,Sub,,0,0,0,,pase {\c&H005CD4FF}yo{\c&H00FFFFFF&} voy
+Dialogue: 1,0:00:23.51,0:00:23.67,Sub,,0,0,0,,pase yo {\c&H005CD4FF}voy{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.67,0:00:23.77,Sub,,0,0,0,,{\c&H005CD4FF}a{\c&H00FFFFFF&} estar pero
+Dialogue: 1,0:00:23.77,0:00:24.09,Sub,,0,0,0,,a {\c&H005CD4FF}estar{\c&H00FFFFFF&} pero
+Dialogue: 1,0:00:24.09,0:00:24.69,Sub,,0,0,0,,a estar {\c&H005CD4FF}pero{\c&H00FFFFFF&}
+Dialogue: 1,0:00:24.69,0:00:24.91,Sub,,0,0,0,,{\c&H005CD4FF}luego{\c&H00FFFFFF&} digo ¿será
+Dialogue: 1,0:00:24.91,0:00:25.09,Sub,,0,0,0,,luego {\c&H005CD4FF}digo{\c&H00FFFFFF&} ¿será
+Dialogue: 1,0:00:25.09,0:00:25.35,Sub,,0,0,0,,luego digo {\c&H005CD4FF}¿será{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.35,0:00:25.47,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} es que
+Dialogue: 1,0:00:25.47,0:00:25.53,Sub,,0,0,0,,que {\c&H005CD4FF}es{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:25.53,0:00:25.61,Sub,,0,0,0,,que es {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.61,0:00:25.73,Sub,,0,0,0,,{\c&H005CD4FF}le{\c&H00FFFFFF&} estoy enseñando
+Dialogue: 1,0:00:25.73,0:00:26.03,Sub,,0,0,0,,le {\c&H005CD4FF}estoy{\c&H00FFFFFF&} enseñando
+Dialogue: 1,0:00:26.03,0:00:28.07,Sub,,0,0,0,,le estoy {\c&H005CD4FF}enseñando{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.26,0:00:28.78,Sub,,0,0,0,,{\c&H005CD4FF}Ay,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.78,0:00:29.10,Sub,,0,0,0,,{\c&H005CD4FF}buena{\c&H00FFFFFF&} pregunta
+Dialogue: 1,0:00:29.10,0:00:29.23,Sub,,0,0,0,,buena {\c&H005CD4FF}pregunta{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.23,0:00:29.57,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} yo creo
+Dialogue: 1,0:00:29.57,0:00:29.73,Sub,,0,0,0,,y {\c&H005CD4FF}yo{\c&H00FFFFFF&} creo
+Dialogue: 1,0:00:29.73,0:00:29.93,Sub,,0,0,0,,y yo {\c&H005CD4FF}creo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.93,0:00:30.11,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} es que
+Dialogue: 1,0:00:30.11,0:00:30.23,Sub,,0,0,0,,que {\c&H005CD4FF}es{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:30.23,0:00:30.39,Sub,,0,0,0,,que es {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.39,0:00:30.63,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} esta etapa
+Dialogue: 1,0:00:30.63,0:00:30.83,Sub,,0,0,0,,en {\c&H005CD4FF}esta{\c&H00FFFFFF&} etapa
+Dialogue: 1,0:00:30.83,0:00:31.15,Sub,,0,0,0,,en esta {\c&H005CD4FF}etapa{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.15,0:00:31.93,Sub,,0,0,0,,{\c&H005CD4FF}formativa{\c&H00FFFFFF&} el perder
+Dialogue: 1,0:00:31.93,0:00:32.45,Sub,,0,0,0,,formativa {\c&H005CD4FF}el{\c&H00FFFFFF&} perder
+Dialogue: 1,0:00:32.45,0:00:32.79,Sub,,0,0,0,,formativa el {\c&H005CD4FF}perder{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.79,0:00:32.97,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} ganar son
+Dialogue: 1,0:00:32.97,0:00:33.39,Sub,,0,0,0,,y {\c&H005CD4FF}ganar{\c&H00FFFFFF&} son
+Dialogue: 1,0:00:33.39,0:00:33.99,Sub,,0,0,0,,y ganar {\c&H005CD4FF}son{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.45,0:00:35.09,Sub,,0,0,0,,{\c&H005CD4FF}fundamentales{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.43,0:00:37.03,Sub,,0,0,0,,{\c&H005CD4FF}Hacen{\c&H00FFFFFF&} parte de
+Dialogue: 1,0:00:37.03,0:00:37.25,Sub,,0,0,0,,Hacen {\c&H005CD4FF}parte{\c&H00FFFFFF&} de
+Dialogue: 1,0:00:37.25,0:00:37.37,Sub,,0,0,0,,Hacen parte {\c&H005CD4FF}de{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.37,0:00:37.45,Sub,,0,0,0,,{\c&H005CD4FF}la{\c&H00FFFFFF&} vida
+Dialogue: 1,0:00:37.45,0:00:37.65,Sub,,0,0,0,,la {\c&H005CD4FF}vida{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.65,0:00:38.37,Sub,,0,0,0,,{\c&H005CD4FF}Hacen{\c&H00FFFFFF&} parte de
+Dialogue: 1,0:00:38.37,0:00:38.67,Sub,,0,0,0,,Hacen {\c&H005CD4FF}parte{\c&H00FFFFFF&} de
+Dialogue: 1,0:00:38.67,0:00:38.81,Sub,,0,0,0,,Hacen parte {\c&H005CD4FF}de{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.81,0:00:38.91,Sub,,0,0,0,,{\c&H005CD4FF}la{\c&H00FFFFFF&} vida
+Dialogue: 1,0:00:38.91,0:00:39.27,Sub,,0,0,0,,la {\c&H005CD4FF}vida{\c&H00FFFFFF&}

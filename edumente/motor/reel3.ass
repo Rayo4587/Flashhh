@@ -1,0 +1,129 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,3.2,2.2,2,90,90,520,1
+Style: Hook,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H38141414,&H00000000,0,0,0,0,100,100,0,0,3,20,0,8,90,90,290,1
+Style: Big,Montserrat ExtraBold,84,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,4,3,5,80,80,0,1
+Style: Tag,Montserrat SemiBold,28,&H00FFFFFF,&H00FFFFFF,&H38141414,&H00000000,0,0,0,0,100,100,5,0,3,12,0,8,90,90,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.15,0:00:03.40,Hook,,0,0,0,,{\fad(220,260)}¿Qué decirle a tu hijo\Nantes de jugar?
+Dialogue: 2,0:00:00.15,0:00:03.40,Tag,,0,0,0,,{\fad(220,260)}EDUMENTE · CON LIZZY CARDONA
+Dialogue: 1,0:00:00.10,0:00:00.58,Sub,,0,0,0,,{\c&H005CD4FF}Mi{\c&H00FFFFFF&} hijo ya
+Dialogue: 1,0:00:00.58,0:00:00.76,Sub,,0,0,0,,Mi {\c&H005CD4FF}hijo{\c&H00FFFFFF&} ya
+Dialogue: 1,0:00:00.76,0:00:00.88,Sub,,0,0,0,,Mi hijo {\c&H005CD4FF}ya{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.88,0:00:01.34,Sub,,0,0,0,,{\c&H005CD4FF}entrena{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.55,0:00:02.03,Sub,,0,0,0,,{\c&H005CD4FF}En{\c&H00FFFFFF&} partido yo
+Dialogue: 1,0:00:02.03,0:00:02.39,Sub,,0,0,0,,En {\c&H005CD4FF}partido{\c&H00FFFFFF&} yo
+Dialogue: 1,0:00:02.39,0:00:02.57,Sub,,0,0,0,,En partido {\c&H005CD4FF}yo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.57,0:00:02.83,Sub,,0,0,0,,{\c&H005CD4FF}grito{\c&H00FFFFFF&} mucho.
+Dialogue: 1,0:00:02.83,0:00:03.29,Sub,,0,0,0,,grito {\c&H005CD4FF}mucho.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.21,0:00:04.69,Sub,,0,0,0,,{\c&H005CD4FF}Yo{\c&H00FFFFFF&} le grito
+Dialogue: 1,0:00:04.69,0:00:05.17,Sub,,0,0,0,,Yo {\c&H005CD4FF}le{\c&H00FFFFFF&} grito
+Dialogue: 1,0:00:05.17,0:00:05.43,Sub,,0,0,0,,Yo le {\c&H005CD4FF}grito{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.43,0:00:05.83,Sub,,0,0,0,,{\c&H005CD4FF}todo{\c&H00FFFFFF&} el tiempo.
+Dialogue: 1,0:00:05.83,0:00:05.97,Sub,,0,0,0,,todo {\c&H005CD4FF}el{\c&H00FFFFFF&} tiempo.
+Dialogue: 1,0:00:05.97,0:00:06.15,Sub,,0,0,0,,todo el {\c&H005CD4FF}tiempo.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.29,0:00:06.37,Sub,,0,0,0,,{\c&H005CD4FF}Y{\c&H00FFFFFF&} yo luego
+Dialogue: 1,0:00:06.37,0:00:06.43,Sub,,0,0,0,,Y {\c&H005CD4FF}yo{\c&H00FFFFFF&} luego
+Dialogue: 1,0:00:06.43,0:00:06.63,Sub,,0,0,0,,Y yo {\c&H005CD4FF}luego{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.63,0:00:06.81,Sub,,0,0,0,,{\c&H005CD4FF}me{\c&H00FFFFFF&} digo,
+Dialogue: 1,0:00:06.81,0:00:07.15,Sub,,0,0,0,,me {\c&H005CD4FF}digo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.15,0:00:07.29,Sub,,0,0,0,,{\c&H005CD4FF}no,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.29,0:00:07.53,Sub,,0,0,0,,{\c&H005CD4FF}no.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.77,0:00:08.13,Sub,,0,0,0,,{\c&H005CD4FF}No,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.13,0:00:08.23,Sub,,0,0,0,,{\c&H005CD4FF}me{\c&H00FFFFFF&} tengo que
+Dialogue: 1,0:00:08.23,0:00:08.45,Sub,,0,0,0,,me {\c&H005CD4FF}tengo{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:08.45,0:00:09.25,Sub,,0,0,0,,me tengo {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.63,0:00:09.87,Sub,,0,0,0,,{\c&H005CD4FF}Pero,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.87,0:00:09.95,Sub,,0,0,0,,{\c&H005CD4FF}por{\c&H00FFFFFF&} ejemplo,
+Dialogue: 1,0:00:09.95,0:00:10.21,Sub,,0,0,0,,por {\c&H005CD4FF}ejemplo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.21,0:00:10.37,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} entrenos,
+Dialogue: 1,0:00:10.37,0:00:11.15,Sub,,0,0,0,,en {\c&H005CD4FF}entrenos,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.69,0:00:11.79,Sub,,0,0,0,,{\c&H005CD4FF}yo{\c&H00FFFFFF&} digo,
+Dialogue: 1,0:00:11.79,0:00:11.89,Sub,,0,0,0,,yo {\c&H005CD4FF}digo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.89,0:00:11.99,Sub,,0,0,0,,{\c&H005CD4FF}no{\c&H00FFFFFF&} me mires.
+Dialogue: 1,0:00:11.99,0:00:12.13,Sub,,0,0,0,,no {\c&H005CD4FF}me{\c&H00FFFFFF&} mires.
+Dialogue: 1,0:00:12.13,0:00:12.61,Sub,,0,0,0,,no me {\c&H005CD4FF}mires.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.61,0:00:13.37,Sub,,0,0,0,,{\c&H005CD4FF}porque{\c&H00FFFFFF&} él me
+Dialogue: 1,0:00:13.37,0:00:13.49,Sub,,0,0,0,,porque {\c&H005CD4FF}él{\c&H00FFFFFF&} me
+Dialogue: 1,0:00:13.49,0:00:13.59,Sub,,0,0,0,,porque él {\c&H005CD4FF}me{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.59,0:00:13.85,Sub,,0,0,0,,{\c&H005CD4FF}mira{\c&H00FFFFFF&} él me
+Dialogue: 1,0:00:13.85,0:00:14.17,Sub,,0,0,0,,mira {\c&H005CD4FF}él{\c&H00FFFFFF&} me
+Dialogue: 1,0:00:14.17,0:00:14.39,Sub,,0,0,0,,mira él {\c&H005CD4FF}me{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.39,0:00:14.53,Sub,,0,0,0,,{\c&H005CD4FF}quiere{\c&H00FFFFFF&} mirar todo
+Dialogue: 1,0:00:14.53,0:00:14.81,Sub,,0,0,0,,quiere {\c&H005CD4FF}mirar{\c&H00FFFFFF&} todo
+Dialogue: 1,0:00:14.81,0:00:14.99,Sub,,0,0,0,,quiere mirar {\c&H005CD4FF}todo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.99,0:00:15.13,Sub,,0,0,0,,{\c&H005CD4FF}el{\c&H00FFFFFF&} tiempo
+Dialogue: 1,0:00:15.13,0:00:15.33,Sub,,0,0,0,,el {\c&H005CD4FF}tiempo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.33,0:00:15.93,Sub,,0,0,0,,{\c&H005CD4FF}¿Cómo{\c&H00FFFFFF&} se puede
+Dialogue: 1,0:00:15.93,0:00:16.65,Sub,,0,0,0,,¿Cómo {\c&H005CD4FF}se{\c&H00FFFFFF&} puede
+Dialogue: 1,0:00:16.65,0:00:16.83,Sub,,0,0,0,,¿Cómo se {\c&H005CD4FF}puede{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.83,0:00:17.07,Sub,,0,0,0,,{\c&H005CD4FF}aumentar{\c&H00FFFFFF&} la confianza?
+Dialogue: 1,0:00:17.07,0:00:17.25,Sub,,0,0,0,,aumentar {\c&H005CD4FF}la{\c&H00FFFFFF&} confianza?
+Dialogue: 1,0:00:17.25,0:00:17.60,Sub,,0,0,0,,aumentar la {\c&H005CD4FF}confianza?{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.69,0:00:18.45,Sub,,0,0,0,,{\c&H005CD4FF}Por{\c&H00FFFFFF&} ejemplo,
+Dialogue: 1,0:00:18.45,0:00:18.93,Sub,,0,0,0,,Por {\c&H005CD4FF}ejemplo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.09,0:00:19.47,Sub,,0,0,0,,{\c&H005CD4FF}antes{\c&H00FFFFFF&} del partido,
+Dialogue: 1,0:00:19.47,0:00:19.67,Sub,,0,0,0,,antes {\c&H005CD4FF}del{\c&H00FFFFFF&} partido,
+Dialogue: 1,0:00:19.67,0:00:20.27,Sub,,0,0,0,,antes del {\c&H005CD4FF}partido,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.10,0:00:21.60,Sub,,0,0,0,,{\c&H005CD4FF}te{\c&H00FFFFFF&} has entrenado,
+Dialogue: 1,0:00:21.60,0:00:21.78,Sub,,0,0,0,,te {\c&H005CD4FF}has{\c&H00FFFFFF&} entrenado,
+Dialogue: 1,0:00:21.78,0:00:22.46,Sub,,0,0,0,,te has {\c&H005CD4FF}entrenado,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:22.46,0:00:22.54,Sub,,0,0,0,,{\c&H005CD4FF}te{\c&H00FFFFFF&} has preparado,
+Dialogue: 1,0:00:22.54,0:00:22.68,Sub,,0,0,0,,te {\c&H005CD4FF}has{\c&H00FFFFFF&} preparado,
+Dialogue: 1,0:00:22.68,0:00:23.54,Sub,,0,0,0,,te has {\c&H005CD4FF}preparado,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.64,0:00:25.10,Sub,,0,0,0,,{\c&H005CD4FF}disfruta{\c&H00FFFFFF&} del juego
+Dialogue: 1,0:00:25.10,0:00:25.24,Sub,,0,0,0,,disfruta {\c&H005CD4FF}del{\c&H00FFFFFF&} juego
+Dialogue: 1,0:00:25.24,0:00:25.48,Sub,,0,0,0,,disfruta del {\c&H005CD4FF}juego{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.48,0:00:25.68,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} vas a
+Dialogue: 1,0:00:25.68,0:00:25.90,Sub,,0,0,0,,que {\c&H005CD4FF}vas{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:25.90,0:00:25.98,Sub,,0,0,0,,que vas {\c&H005CD4FF}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.98,0:00:26.14,Sub,,0,0,0,,{\c&H005CD4FF}hacer{\c&H00FFFFFF&} hoy,
+Dialogue: 1,0:00:26.14,0:00:26.48,Sub,,0,0,0,,hacer {\c&H005CD4FF}hoy,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:26.56,0:00:26.74,Sub,,0,0,0,,{\c&H005CD4FF}pase{\c&H00FFFFFF&} lo que
+Dialogue: 1,0:00:26.74,0:00:26.86,Sub,,0,0,0,,pase {\c&H005CD4FF}lo{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:26.86,0:00:27.00,Sub,,0,0,0,,pase lo {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.00,0:00:27.36,Sub,,0,0,0,,{\c&H005CD4FF}pase,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.36,0:00:27.44,Sub,,0,0,0,,{\c&H005CD4FF}yo{\c&H00FFFFFF&} estoy
+Dialogue: 1,0:00:27.44,0:00:27.70,Sub,,0,0,0,,yo {\c&H005CD4FF}estoy{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.56,0:00:30.04,Sub,,0,0,0,,{\c&H005CD4FF}Darle{\c&H00FFFFFF&} esa seguridad
+Dialogue: 1,0:00:30.04,0:00:30.22,Sub,,0,0,0,,Darle {\c&H005CD4FF}esa{\c&H00FFFFFF&} seguridad
+Dialogue: 1,0:00:30.22,0:00:30.64,Sub,,0,0,0,,Darle esa {\c&H005CD4FF}seguridad{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.64,0:00:30.98,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} más allá
+Dialogue: 1,0:00:30.98,0:00:31.46,Sub,,0,0,0,,que {\c&H005CD4FF}más{\c&H00FFFFFF&} allá
+Dialogue: 1,0:00:31.46,0:00:31.70,Sub,,0,0,0,,que más {\c&H005CD4FF}allá{\c&H00FFFFFF&}
+Dialogue: 1,0:00:31.70,0:00:31.86,Sub,,0,0,0,,{\c&H005CD4FF}del{\c&H00FFFFFF&} resultado,
+Dialogue: 1,0:00:31.86,0:00:32.52,Sub,,0,0,0,,del {\c&H005CD4FF}resultado,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.66,0:00:33.00,Sub,,0,0,0,,{\c&H005CD4FF}él{\c&H00FFFFFF&} va a
+Dialogue: 1,0:00:33.00,0:00:33.12,Sub,,0,0,0,,él {\c&H005CD4FF}va{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:33.12,0:00:33.28,Sub,,0,0,0,,él va {\c&H005CD4FF}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.80,0:00:33.98,Sub,,0,0,0,,{\c&H005CD4FF}con{\c&H00FFFFFF&} mi apoyo,
+Dialogue: 1,0:00:33.98,0:00:34.12,Sub,,0,0,0,,con {\c&H005CD4FF}mi{\c&H00FFFFFF&} apoyo,
+Dialogue: 1,0:00:34.12,0:00:34.60,Sub,,0,0,0,,con mi {\c&H005CD4FF}apoyo,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.86,0:00:35.30,Sub,,0,0,0,,{\c&H005CD4FF}yo{\c&H00FFFFFF&} voy a
+Dialogue: 1,0:00:35.30,0:00:35.46,Sub,,0,0,0,,yo {\c&H005CD4FF}voy{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:35.46,0:00:35.52,Sub,,0,0,0,,yo voy {\c&H005CD4FF}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.52,0:00:35.76,Sub,,0,0,0,,{\c&H005CD4FF}estar{\c&H00FFFFFF&} para él.
+Dialogue: 1,0:00:35.76,0:00:36.26,Sub,,0,0,0,,estar {\c&H005CD4FF}para{\c&H00FFFFFF&} él.
+Dialogue: 1,0:00:36.26,0:00:36.60,Sub,,0,0,0,,estar para {\c&H005CD4FF}él.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.04,0:00:37.52,Sub,,0,0,0,,{\c&H005CD4FF}Y{\c&H00FFFFFF&} eso hace
+Dialogue: 1,0:00:37.52,0:00:37.68,Sub,,0,0,0,,Y {\c&H005CD4FF}eso{\c&H00FFFFFF&} hace
+Dialogue: 1,0:00:37.68,0:00:37.84,Sub,,0,0,0,,Y eso {\c&H005CD4FF}hace{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.84,0:00:38.00,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} el niño
+Dialogue: 1,0:00:38.00,0:00:38.08,Sub,,0,0,0,,que {\c&H005CD4FF}el{\c&H00FFFFFF&} niño
+Dialogue: 1,0:00:38.08,0:00:38.28,Sub,,0,0,0,,que el {\c&H005CD4FF}niño{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.28,0:00:38.58,Sub,,0,0,0,,{\c&H005CD4FF}se{\c&H00FFFFFF&} sienta seguro,
+Dialogue: 1,0:00:38.58,0:00:38.94,Sub,,0,0,0,,se {\c&H005CD4FF}sienta{\c&H00FFFFFF&} seguro,
+Dialogue: 1,0:00:38.94,0:00:39.46,Sub,,0,0,0,,se sienta {\c&H005CD4FF}seguro,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:40.16,0:00:40.38,Sub,,0,0,0,,{\c&H005CD4FF}juegue{\c&H00FFFFFF&} más tranquilo.
+Dialogue: 1,0:00:40.38,0:00:40.60,Sub,,0,0,0,,juegue {\c&H005CD4FF}más{\c&H00FFFFFF&} tranquilo.
+Dialogue: 1,0:00:40.60,0:00:40.95,Sub,,0,0,0,,juegue más {\c&H005CD4FF}tranquilo.{\c&H00FFFFFF&}
+Dialogue: 3,0:00:26.50,0:00:28.60,Big,,0,0,0,,{\fad(180,240)\pos(540,880)}Pase lo que pase,\Nyo estoy contigo.

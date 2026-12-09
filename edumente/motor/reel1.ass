@@ -1,0 +1,168 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat ExtraBold,66,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,3.2,2.2,2,90,90,520,1
+Style: Hook,Montserrat ExtraBold,64,&H00FFFFFF,&H00FFFFFF,&H38141414,&H00000000,0,0,0,0,100,100,0,0,3,20,0,8,90,90,290,1
+Style: Big,Montserrat ExtraBold,84,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,4,3,5,80,80,0,1
+Style: Tag,Montserrat SemiBold,28,&H00FFFFFF,&H00FFFFFF,&H38141414,&H00000000,0,0,0,0,100,100,5,0,3,12,0,8,90,90,200,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.15,0:00:03.40,Hook,,0,0,0,,{\fad(220,260)}Los sueños que cumplimos\Ny la huella que dejamos
+Dialogue: 2,0:00:00.15,0:00:03.40,Tag,,0,0,0,,{\fad(220,260)}EDUMENTE · CON LIZZY CARDONA
+Dialogue: 1,0:00:00.08,0:00:00.14,Sub,,0,0,0,,{\c&H005CD4FF}yo{\c&H00FFFFFF&} tenía mi
+Dialogue: 1,0:00:00.14,0:00:00.32,Sub,,0,0,0,,yo {\c&H005CD4FF}tenía{\c&H00FFFFFF&} mi
+Dialogue: 1,0:00:00.32,0:00:00.46,Sub,,0,0,0,,yo tenía {\c&H005CD4FF}mi{\c&H00FFFFFF&}
+Dialogue: 1,0:00:00.46,0:00:00.66,Sub,,0,0,0,,{\c&H005CD4FF}mapa{\c&H00FFFFFF&} de sueños
+Dialogue: 1,0:00:00.66,0:00:00.78,Sub,,0,0,0,,mapa {\c&H005CD4FF}de{\c&H00FFFFFF&} sueños
+Dialogue: 1,0:00:00.78,0:00:01.04,Sub,,0,0,0,,mapa de {\c&H005CD4FF}sueños{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.04,0:00:01.16,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} mi mapa
+Dialogue: 1,0:00:01.16,0:00:01.28,Sub,,0,0,0,,y {\c&H005CD4FF}mi{\c&H00FFFFFF&} mapa
+Dialogue: 1,0:00:01.28,0:00:01.44,Sub,,0,0,0,,y mi {\c&H005CD4FF}mapa{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.44,0:00:01.58,Sub,,0,0,0,,{\c&H005CD4FF}de{\c&H00FFFFFF&} sueños que
+Dialogue: 1,0:00:01.58,0:00:01.68,Sub,,0,0,0,,de {\c&H005CD4FF}sueños{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:01.68,0:00:01.80,Sub,,0,0,0,,de sueños {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:01.80,0:00:01.90,Sub,,0,0,0,,{\c&H005CD4FF}lo{\c&H00FFFFFF&} pegaba así
+Dialogue: 1,0:00:01.90,0:00:02.20,Sub,,0,0,0,,lo {\c&H005CD4FF}pegaba{\c&H00FFFFFF&} así
+Dialogue: 1,0:00:02.20,0:00:02.34,Sub,,0,0,0,,lo pegaba {\c&H005CD4FF}así{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.34,0:00:02.44,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} el techo
+Dialogue: 1,0:00:02.44,0:00:02.52,Sub,,0,0,0,,en {\c&H005CD4FF}el{\c&H00FFFFFF&} techo
+Dialogue: 1,0:00:02.52,0:00:02.80,Sub,,0,0,0,,en el {\c&H005CD4FF}techo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:02.80,0:00:03.02,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} lo veía
+Dialogue: 1,0:00:03.02,0:00:03.12,Sub,,0,0,0,,y {\c&H005CD4FF}lo{\c&H00FFFFFF&} veía
+Dialogue: 1,0:00:03.12,0:00:03.28,Sub,,0,0,0,,y lo {\c&H005CD4FF}veía{\c&H00FFFFFF&}
+Dialogue: 1,0:00:03.28,0:00:03.42,Sub,,0,0,0,,{\c&H005CD4FF}todas{\c&H00FFFFFF&} las mañanas,
+Dialogue: 1,0:00:03.42,0:00:03.58,Sub,,0,0,0,,todas {\c&H005CD4FF}las{\c&H00FFFFFF&} mañanas,
+Dialogue: 1,0:00:03.58,0:00:04.02,Sub,,0,0,0,,todas las {\c&H005CD4FF}mañanas,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:04.70,0:00:05.04,Sub,,0,0,0,,{\c&H005CD4FF}el{\c&H00FFFFFF&} logo de
+Dialogue: 1,0:00:05.04,0:00:05.16,Sub,,0,0,0,,el {\c&H005CD4FF}logo{\c&H00FFFFFF&} de
+Dialogue: 1,0:00:05.16,0:00:05.30,Sub,,0,0,0,,el logo {\c&H005CD4FF}de{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.30,0:00:05.86,Sub,,0,0,0,,{\c&H005CD4FF}RCN,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:05.90,0:00:06.04,Sub,,0,0,0,,{\c&H005CD4FF}estaba{\c&H00FFFFFF&} el logo
+Dialogue: 1,0:00:06.04,0:00:06.20,Sub,,0,0,0,,estaba {\c&H005CD4FF}el{\c&H00FFFFFF&} logo
+Dialogue: 1,0:00:06.20,0:00:06.30,Sub,,0,0,0,,estaba el {\c&H005CD4FF}logo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:06.30,0:00:06.38,Sub,,0,0,0,,{\c&H005CD4FF}de{\c&H00FFFFFF&} win Sports,
+Dialogue: 1,0:00:06.38,0:00:07.10,Sub,,0,0,0,,de {\c&H005CD4FF}win Sports,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.18,0:00:07.34,Sub,,0,0,0,,{\c&H005CD4FF}estaba{\c&H00FFFFFF&} el logo
+Dialogue: 1,0:00:07.34,0:00:07.50,Sub,,0,0,0,,estaba {\c&H005CD4FF}el{\c&H00FFFFFF&} logo
+Dialogue: 1,0:00:07.50,0:00:07.60,Sub,,0,0,0,,estaba el {\c&H005CD4FF}logo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:07.60,0:00:07.72,Sub,,0,0,0,,{\c&H005CD4FF}de{\c&H00FFFFFF&} ESPN,
+Dialogue: 1,0:00:07.72,0:00:08.10,Sub,,0,0,0,,de {\c&H005CD4FF}ESPN,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.13,0:00:08.23,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} yo decía,
+Dialogue: 1,0:00:08.23,0:00:08.31,Sub,,0,0,0,,y {\c&H005CD4FF}yo{\c&H00FFFFFF&} decía,
+Dialogue: 1,0:00:08.31,0:00:08.65,Sub,,0,0,0,,y yo {\c&H005CD4FF}decía,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:08.73,0:00:09.11,Sub,,0,0,0,,{\c&H005CD4FF}en{\c&H00FFFFFF&} cualquiera de
+Dialogue: 1,0:00:09.11,0:00:09.63,Sub,,0,0,0,,en {\c&H005CD4FF}cualquiera{\c&H00FFFFFF&} de
+Dialogue: 1,0:00:09.63,0:00:09.81,Sub,,0,0,0,,en cualquiera {\c&H005CD4FF}de{\c&H00FFFFFF&}
+Dialogue: 1,0:00:09.81,0:00:10.05,Sub,,0,0,0,,{\c&H005CD4FF}esos{\c&H00FFFFFF&} voy a
+Dialogue: 1,0:00:10.05,0:00:10.29,Sub,,0,0,0,,esos {\c&H005CD4FF}voy{\c&H00FFFFFF&} a
+Dialogue: 1,0:00:10.29,0:00:10.35,Sub,,0,0,0,,esos voy {\c&H005CD4FF}a{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.35,0:00:10.61,Sub,,0,0,0,,{\c&H005CD4FF}estar,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:10.61,0:00:10.73,Sub,,0,0,0,,{\c&H005CD4FF}pero{\c&H00FFFFFF&} yo voy
+Dialogue: 1,0:00:10.73,0:00:10.95,Sub,,0,0,0,,pero {\c&H005CD4FF}yo{\c&H00FFFFFF&} voy
+Dialogue: 1,0:00:10.95,0:00:11.41,Sub,,0,0,0,,pero yo {\c&H005CD4FF}voy{\c&H00FFFFFF&}
+Dialogue: 1,0:00:11.41,0:00:11.49,Sub,,0,0,0,,{\c&H005CD4FF}a{\c&H00FFFFFF&} estar
+Dialogue: 1,0:00:11.49,0:00:11.87,Sub,,0,0,0,,a {\c&H005CD4FF}estar{\c&H00FFFFFF&}
+Dialogue: 1,0:00:12.43,0:00:12.79,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} todo se
+Dialogue: 1,0:00:12.79,0:00:12.99,Sub,,0,0,0,,y {\c&H005CD4FF}todo{\c&H00FFFFFF&} se
+Dialogue: 1,0:00:12.99,0:00:13.11,Sub,,0,0,0,,y todo {\c&H005CD4FF}se{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.11,0:00:13.19,Sub,,0,0,0,,{\c&H005CD4FF}me{\c&H00FFFFFF&} dieron se
+Dialogue: 1,0:00:13.19,0:00:13.47,Sub,,0,0,0,,me {\c&H005CD4FF}dieron{\c&H00FFFFFF&} se
+Dialogue: 1,0:00:13.47,0:00:13.77,Sub,,0,0,0,,me dieron {\c&H005CD4FF}se{\c&H00FFFFFF&}
+Dialogue: 1,0:00:13.77,0:00:13.89,Sub,,0,0,0,,{\c&H005CD4FF}me{\c&H00FFFFFF&} dio RCN,
+Dialogue: 1,0:00:13.89,0:00:13.99,Sub,,0,0,0,,me {\c&H005CD4FF}dio{\c&H00FFFFFF&} RCN,
+Dialogue: 1,0:00:13.99,0:00:14.33,Sub,,0,0,0,,me dio {\c&H005CD4FF}RCN,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.33,0:00:14.49,Sub,,0,0,0,,{\c&H005CD4FF}se{\c&H00FFFFFF&} me dio
+Dialogue: 1,0:00:14.49,0:00:14.61,Sub,,0,0,0,,se {\c&H005CD4FF}me{\c&H00FFFFFF&} dio
+Dialogue: 1,0:00:14.61,0:00:14.69,Sub,,0,0,0,,se me {\c&H005CD4FF}dio{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.69,0:00:14.89,Sub,,0,0,0,,{\c&H005CD4FF}Win,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:14.89,0:00:14.99,Sub,,0,0,0,,{\c&H005CD4FF}se{\c&H00FFFFFF&} me dio
+Dialogue: 1,0:00:14.99,0:00:15.09,Sub,,0,0,0,,se {\c&H005CD4FF}me{\c&H00FFFFFF&} dio
+Dialogue: 1,0:00:15.09,0:00:15.25,Sub,,0,0,0,,se me {\c&H005CD4FF}dio{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.25,0:00:15.49,Sub,,0,0,0,,{\c&H005CD4FF}ESPN{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.49,0:00:15.61,Sub,,0,0,0,,{\c&H005CD4FF}yo{\c&H00FFFFFF&} tengo una
+Dialogue: 1,0:00:15.61,0:00:15.81,Sub,,0,0,0,,yo {\c&H005CD4FF}tengo{\c&H00FFFFFF&} una
+Dialogue: 1,0:00:15.81,0:00:15.99,Sub,,0,0,0,,yo tengo {\c&H005CD4FF}una{\c&H00FFFFFF&}
+Dialogue: 1,0:00:15.99,0:00:16.45,Sub,,0,0,0,,{\c&H005CD4FF}palabrita{\c&H00FFFFFF&} aquí tatuada
+Dialogue: 1,0:00:16.45,0:00:16.61,Sub,,0,0,0,,palabrita {\c&H005CD4FF}aquí{\c&H00FFFFFF&} tatuada
+Dialogue: 1,0:00:16.61,0:00:16.95,Sub,,0,0,0,,palabrita aquí {\c&H005CD4FF}tatuada{\c&H00FFFFFF&}
+Dialogue: 1,0:00:16.95,0:00:17.07,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} llamo Maktub
+Dialogue: 1,0:00:17.07,0:00:17.31,Sub,,0,0,0,,que {\c&H005CD4FF}llamo{\c&H00FFFFFF&} Maktub
+Dialogue: 1,0:00:17.31,0:00:17.79,Sub,,0,0,0,,que llamo {\c&H005CD4FF}Maktub{\c&H00FFFFFF&}
+Dialogue: 1,0:00:17.79,0:00:18.71,Sub,,0,0,0,,{\c&H005CD4FF}que{\c&H00FFFFFF&} significa todo
+Dialogue: 1,0:00:18.71,0:00:19.63,Sub,,0,0,0,,que {\c&H005CD4FF}significa{\c&H00FFFFFF&} todo
+Dialogue: 1,0:00:19.63,0:00:19.85,Sub,,0,0,0,,que significa {\c&H005CD4FF}todo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:19.87,0:00:20.01,Sub,,0,0,0,,{\c&H005CD4FF}lo{\c&H00FFFFFF&} que está
+Dialogue: 1,0:00:20.01,0:00:20.09,Sub,,0,0,0,,lo {\c&H005CD4FF}que{\c&H00FFFFFF&} está
+Dialogue: 1,0:00:20.09,0:00:20.25,Sub,,0,0,0,,lo que {\c&H005CD4FF}está{\c&H00FFFFFF&}
+Dialogue: 1,0:00:20.25,0:00:20.67,Sub,,0,0,0,,{\c&H005CD4FF}destinado{\c&H00FFFFFF&} a ser
+Dialogue: 1,0:00:20.67,0:00:20.75,Sub,,0,0,0,,destinado {\c&H005CD4FF}a{\c&H00FFFFFF&} ser
+Dialogue: 1,0:00:20.75,0:00:21.09,Sub,,0,0,0,,destinado a {\c&H005CD4FF}ser{\c&H00FFFFFF&}
+Dialogue: 1,0:00:21.73,0:00:22.25,Sub,,0,0,0,,{\c&H005CD4FF}encontrará{\c&H00FFFFFF&} una mágica
+Dialogue: 1,0:00:22.25,0:00:23.31,Sub,,0,0,0,,encontrará {\c&H005CD4FF}una{\c&H00FFFFFF&} mágica
+Dialogue: 1,0:00:23.31,0:00:23.83,Sub,,0,0,0,,encontrará una {\c&H005CD4FF}mágica{\c&H00FFFFFF&}
+Dialogue: 1,0:00:23.83,0:00:24.03,Sub,,0,0,0,,{\c&H005CD4FF}manera{\c&H00FFFFFF&} de manifestarse
+Dialogue: 1,0:00:24.03,0:00:24.19,Sub,,0,0,0,,manera {\c&H005CD4FF}de{\c&H00FFFFFF&} manifestarse
+Dialogue: 1,0:00:24.19,0:00:24.97,Sub,,0,0,0,,manera de {\c&H005CD4FF}manifestarse{\c&H00FFFFFF&}
+Dialogue: 1,0:00:25.03,0:00:25.77,Sub,,0,0,0,,{\c&H005CD4FF}como{\c&H00FFFFFF&} vos haces
+Dialogue: 1,0:00:25.77,0:00:26.71,Sub,,0,0,0,,como {\c&H005CD4FF}vos{\c&H00FFFFFF&} haces
+Dialogue: 1,0:00:26.71,0:00:27.01,Sub,,0,0,0,,como vos {\c&H005CD4FF}haces{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.01,0:00:27.37,Sub,,0,0,0,,{\c&H005CD4FF}sentir{\c&H00FFFFFF&} a las
+Dialogue: 1,0:00:27.37,0:00:27.49,Sub,,0,0,0,,sentir {\c&H005CD4FF}a{\c&H00FFFFFF&} las
+Dialogue: 1,0:00:27.49,0:00:27.63,Sub,,0,0,0,,sentir a {\c&H005CD4FF}las{\c&H00FFFFFF&}
+Dialogue: 1,0:00:27.63,0:00:27.83,Sub,,0,0,0,,{\c&H005CD4FF}demás{\c&H00FFFFFF&} personas,
+Dialogue: 1,0:00:27.83,0:00:28.45,Sub,,0,0,0,,demás {\c&H005CD4FF}personas,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:28.55,0:00:28.95,Sub,,0,0,0,,{\c&H005CD4FF}eso{\c&H00FFFFFF&} nunca se
+Dialogue: 1,0:00:28.95,0:00:29.29,Sub,,0,0,0,,eso {\c&H005CD4FF}nunca{\c&H00FFFFFF&} se
+Dialogue: 1,0:00:29.29,0:00:29.45,Sub,,0,0,0,,eso nunca {\c&H005CD4FF}se{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.45,0:00:29.89,Sub,,0,0,0,,{\c&H005CD4FF}olvida.{\c&H00FFFFFF&}
+Dialogue: 1,0:00:29.89,0:00:30.07,Sub,,0,0,0,,{\c&H005CD4FF}la{\c&H00FFFFFF&} calidez que
+Dialogue: 1,0:00:30.07,0:00:30.51,Sub,,0,0,0,,la {\c&H005CD4FF}calidez{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:30.51,0:00:30.71,Sub,,0,0,0,,la calidez {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:30.71,0:00:30.89,Sub,,0,0,0,,{\c&H005CD4FF}se{\c&H00FFFFFF&} siente al
+Dialogue: 1,0:00:30.89,0:00:31.33,Sub,,0,0,0,,se {\c&H005CD4FF}siente{\c&H00FFFFFF&} al
+Dialogue: 1,0:00:31.33,0:00:32.15,Sub,,0,0,0,,se siente {\c&H005CD4FF}al{\c&H00FFFFFF&}
+Dialogue: 1,0:00:32.15,0:00:32.57,Sub,,0,0,0,,{\c&H005CD4FF}tenerte{\c&H00FFFFFF&} cerca al
+Dialogue: 1,0:00:32.57,0:00:32.99,Sub,,0,0,0,,tenerte {\c&H005CD4FF}cerca{\c&H00FFFFFF&} al
+Dialogue: 1,0:00:32.99,0:00:33.77,Sub,,0,0,0,,tenerte cerca {\c&H005CD4FF}al{\c&H00FFFFFF&}
+Dialogue: 1,0:00:33.77,0:00:34.71,Sub,,0,0,0,,{\c&H005CD4FF}escucharte,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:34.83,0:00:35.31,Sub,,0,0,0,,{\c&H005CD4FF}el{\c&H00FFFFFF&} trato que
+Dialogue: 1,0:00:35.31,0:00:35.75,Sub,,0,0,0,,el {\c&H005CD4FF}trato{\c&H00FFFFFF&} que
+Dialogue: 1,0:00:35.75,0:00:35.91,Sub,,0,0,0,,el trato {\c&H005CD4FF}que{\c&H00FFFFFF&}
+Dialogue: 1,0:00:35.91,0:00:36.13,Sub,,0,0,0,,{\c&H005CD4FF}tiene{\c&H00FFFFFF&} con todos
+Dialogue: 1,0:00:36.13,0:00:36.39,Sub,,0,0,0,,tiene {\c&H005CD4FF}con{\c&H00FFFFFF&} todos
+Dialogue: 1,0:00:36.39,0:00:36.69,Sub,,0,0,0,,tiene con {\c&H005CD4FF}todos{\c&H00FFFFFF&}
+Dialogue: 1,0:00:36.69,0:00:37.23,Sub,,0,0,0,,{\c&H005CD4FF}nosotros{\c&H00FFFFFF&} es súper
+Dialogue: 1,0:00:37.23,0:00:37.49,Sub,,0,0,0,,nosotros {\c&H005CD4FF}es{\c&H00FFFFFF&} súper
+Dialogue: 1,0:00:37.49,0:00:37.81,Sub,,0,0,0,,nosotros es {\c&H005CD4FF}súper{\c&H00FFFFFF&}
+Dialogue: 1,0:00:37.81,0:00:38.14,Sub,,0,0,0,,{\c&H005CD4FF}especial,{\c&H00FFFFFF&}
+Dialogue: 1,0:00:38.14,0:00:38.54,Sub,,0,0,0,,{\c&H005CD4FF}muchas{\c&H00FFFFFF&} gracias Camilo
+Dialogue: 1,0:00:38.54,0:00:38.78,Sub,,0,0,0,,muchas {\c&H005CD4FF}gracias{\c&H00FFFFFF&} Camilo
+Dialogue: 1,0:00:38.78,0:00:39.16,Sub,,0,0,0,,muchas gracias {\c&H005CD4FF}Camilo{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.16,0:00:39.48,Sub,,0,0,0,,{\c&H005CD4FF}por{\c&H00FFFFFF&} invitarme
+Dialogue: 1,0:00:39.48,0:00:39.92,Sub,,0,0,0,,por {\c&H005CD4FF}invitarme{\c&H00FFFFFF&}
+Dialogue: 1,0:00:39.92,0:00:40.18,Sub,,0,0,0,,{\c&H005CD4FF}y{\c&H00FFFFFF&} por último
+Dialogue: 1,0:00:40.18,0:00:40.34,Sub,,0,0,0,,y {\c&H005CD4FF}por{\c&H00FFFFFF&} último
+Dialogue: 1,0:00:40.34,0:00:40.80,Sub,,0,0,0,,y por {\c&H005CD4FF}último{\c&H00FFFFFF&}
+Dialogue: 1,0:00:42.36,0:00:42.96,Sub,,0,0,0,,{\c&H005CD4FF}quiero{\c&H00FFFFFF&} entregarte
+Dialogue: 1,0:00:42.96,0:00:44.08,Sub,,0,0,0,,quiero {\c&H005CD4FF}entregarte{\c&H00FFFFFF&}
+Dialogue: 1,0:00:44.08,0:00:44.20,Sub,,0,0,0,,{\c&H005CD4FF}un{\c&H00FFFFFF&} obsequio
+Dialogue: 1,0:00:44.20,0:00:44.80,Sub,,0,0,0,,un {\c&H005CD4FF}obsequio{\c&H00FFFFFF&}
+Dialogue: 1,0:00:45.94,0:00:46.52,Sub,,0,0,0,,{\c&H005CD4FF}detallito{\c&H00FFFFFF&} aprovechando
+Dialogue: 1,0:00:46.52,0:00:47.24,Sub,,0,0,0,,detallito {\c&H005CD4FF}aprovechando{\c&H00FFFFFF&}
+Dialogue: 1,0:00:47.24,0:00:47.58,Sub,,0,0,0,,{\c&H005CD4FF}aquí{\c&H00FFFFFF&} también la
+Dialogue: 1,0:00:47.58,0:00:48.64,Sub,,0,0,0,,aquí {\c&H005CD4FF}también{\c&H00FFFFFF&} la
+Dialogue: 1,0:00:48.64,0:00:48.96,Sub,,0,0,0,,aquí también {\c&H005CD4FF}la{\c&H00FFFFFF&}
+Dialogue: 1,0:00:48.96,0:00:50.10,Sub,,0,0,0,,{\c&H005CD4FF}Navidad{\c&H00FFFFFF&}
+Dialogue: 1,0:00:50.10,0:00:50.79,Sub,,0,0,0,,{\c&H005CD4FF}Gracias{\c&H00FFFFFF&}
+Dialogue: 1,0:00:51.37,0:00:51.65,Sub,,0,0,0,,{\c&H005CD4FF}se{\c&H00FFFFFF&} con las
+Dialogue: 1,0:00:51.65,0:00:51.75,Sub,,0,0,0,,se {\c&H005CD4FF}con{\c&H00FFFFFF&} las
+Dialogue: 1,0:00:51.75,0:00:52.69,Sub,,0,0,0,,se con {\c&H005CD4FF}las{\c&H00FFFFFF&}
+Dialogue: 1,0:00:52.69,0:00:53.17,Sub,,0,0,0,,{\c&H005CD4FF}ganas{\c&H00FFFFFF&} de
+Dialogue: 1,0:00:53.17,0:00:53.35,Sub,,0,0,0,,ganas {\c&H005CD4FF}de{\c&H00FFFFFF&}
