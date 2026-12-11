@@ -147,24 +147,74 @@ def compose(reel, cfg, preview=None):
     CL1 = fit(cfg['cierre']['l1'], 110, c1col, shadow=0, tracking=-3); CL2 = fit(cfg['cierre']['l2'], 110, c2col, shadow=0, tracking=-3)
     CL3 = text_layer(cfg['cierre']['l3'], mont(38, 600), smallcol, shadow=0)
     LOGO = logo('blanco' if bg == AZUL else 'azul')
+    # --- caras por toma: ningún texto encima de una cara ---
+    import cv2
+    FF = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_frontalface_default.xml')
+    PF = cv2.CascadeClassifier(cv2.data.haarcascades + 'haarcascade_profileface.xml')
+    def faces_at(tt):
+        raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(max(0, min(tt, DUR - .4))), '-i', SRC, '-frames:v', '1', '-vf', 'scale=540:960',
+                              '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], capture_output=True).stdout
+        g = np.frombuffer(raw, np.uint8).reshape(960, 540)
+        det = list(FF.detectMultiScale(g, 1.08, 5, minSize=(50, 50))) + list(PF.detectMultiScale(g, 1.08, 5, minSize=(50, 50)))
+        det = [d for d in det if d[3] > 70 and d[1] < 700]
+        return [(y * 2, (y + h) * 2) for x, y, w, h in det]
+    BANDS = []
+    for sh in TL['shots']:
+        ys = []
+        for tt in (sh['o'] + .08, sh['o'] + sh['d'] / 2, sh['o'] + sh['d'] - .08):
+            ys += faces_at(tt)
+        if ys:
+            y0 = min(a for a, b in ys); y1 = max(b for a, b in ys)
+            pad = (y1 - y0) * .18; BANDS.append((sh['o'], sh['o'] + sh['d'], y0 - pad, y1 + pad))
+        else:
+            BANDS.append((sh['o'], sh['o'] + sh['d'], 380, 960))   # respaldo: zona típica de la cara en primer plano
+    def band(t0, t1):
+        bs = [(a, b) for (o, e, a, b) in BANDS if o < t1 and e > t0]
+        return (min(a for a, b in bs), max(b for a, b in bs)) if bs else None
+    def place(y, h, t0, t1, lo=300, hi=1400):
+        b = band(t0, t1)
+        if not b or y + h < b[0] or y > b[1]: return y
+        if b[1] + 40 + h <= hi: return b[1] + 40
+        if b[0] - 40 - h >= lo: return b[0] - 40 - h
+        return hi - h
+    HOOK_H = sum(l.shape[0] + 22 for l in HOOK) + 18 + HOOK_SUB.shape[0]
+    HOOK_Y = place(420, HOOK_H, 0, 2.9)
+    # acentos que se ven al mismo tiempo se ubican como un bloque apilado
+    ACC.sort(key=lambda a: a[3]); groups = []
+    for it in ACC:
+        if groups and any(it[1] < g[2] and it[2] > g[1] for g in groups[-1]): groups[-1].append(it)
+        else: groups.append([it])
+    NEW = []
+    for g in groups:
+        hs = [l.shape[0] for l, *_ in g]; blk = sum(hs) + 24 * (len(g) - 1) + 30
+        y0 = place(g[0][3], blk, min(x[1] for x in g), max(x[2] for x in g))
+        for (lay, t0, t1, _), h in zip(g, hs):
+            NEW.append((lay, t0, t1, y0)); y0 += h + 24
+    ACC = NEW
+    LT = [(lay, a0, a1, place(1180, lay.shape[0], a0, a1)) for lay, a0, a1 in LT]
+    yy_ = np.arange(H, dtype=np.float32)
+    HB0, HB1 = HOOK_Y - 90, HOOK_Y + HOOK_H + 70
+    HOOKBAND = (np.clip((yy_ - HB0) / 120, 0, 1) * np.clip((HB1 - yy_) / 120, 0, 1))[:, None, None] * .6
+    print('caras', reel, 'titular y=', int(HOOK_Y), 'acentos', [int(a[3]) for a in ACC], 'rotulos', [int(l[3]) for l in LT], flush=True)
 
     def draw(f, t):
         g = env(t, 0, 2.9, .2, .25)
-        if g: f[:] = f * (1 - GRAD * g)
-        y = 420
+        if g: f[:] = f * (1 - HOOKBAND * g)
+        y = HOOK_Y
         for i, lay in enumerate(HOOK):
             a = env(t, .1 + i * .16, 2.85, .35, .2)
             if a: put(f, lay, 70 - (1 - ease((t - .1 - i * .16) / .45)) * 120, y, a)
             y += lay.shape[0] + 22
         a = env(t, .6, 2.85, .3, .2)
         if a: put(f, HOOK_SUB, 74, y + 18, a)
-        for lay, a0, a1 in LT:
+        for lay, a0, a1, ly in LT:
             a = env(t, a0 + .2, a1, .35, .3)
-            if a: put(f, lay, 60 - (1 - ease((t - a0 - .2) / .4)) * 200, 1180, a)
+            if a: put(f, lay, 60 - (1 - ease((t - a0 - .2) / .4)) * 200, ly, a)
         for lay, t0, t1, yy in ACC:
             a = env(t, t0, t1, .25, .3)
             if a: put(f, lay, (W - lay.shape[1]) / 2, yy + (1 - ease((t - t0) / .3)) * 30, a)
-        if t < CLOSE:
+        hide = cfg.get('hide_subs_acc') and any(t0 <= t <= t1 for _, t0, t1, _ in ACC)
+        if t < CLOSE and not hide:
             for a0, a1, txt in CAPS:
                 a = env(t, a0, a1, .04, .04)
                 if a: l = sub_layer(txt); put(f, l, (W - l.shape[1]) / 2, 1430, a)
@@ -243,7 +293,7 @@ def config(reel):
         if t:
             acc.append(('u', (text_layer('PASE LO QUE PASE,', mont(78, 800), WHITE, -2, .8), t - .05, t + 2.4, 830)))
             acc.append(('u', (underlined('YO ESTOY CONTIGO.', CIAN, 78), t + .45, t + 2.4, 930)))
-        return {'hook': ['¿QUÉ DECIRLE', 'A TU HIJO', 'ANTES DE JUGAR?'], 'hook_sub': 'Desde la tribuna · con Lizzy Cardona',
+        return {'hide_subs_acc': True, 'hook': ['¿QUÉ DECIRLE', 'A TU HIJO', 'ANTES DE JUGAR?'], 'hook_sub': 'Desde la tribuna · con Lizzy Cardona',
                 'people': PEOPLE, 'acentos': acc,
                 'cierre': {'fondo': 'blanco', 'l1': 'PRIMERO', 'l2': 'LA CABEZA.', 'l3': 'Edumente · Preparación integral deportiva'}}
 
