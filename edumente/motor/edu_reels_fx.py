@@ -273,6 +273,12 @@ PEOPLE = {'L': ('Lizzy Cardona', 'Periodista deportiva'), 'C': ('Camilo', 'Psic�
 
 
 def config(reel):
+    if reel == 'trailer':
+        t = word_time(reel, r'^Maktub')
+        acc = [('chip', (chip('MAKTUB', VIOLETA, 46), t - .1, t + 3.0, 980))] if t else []
+        return {'hook': ['LO QUE NO SALE', 'EN EL MARCADOR.'], 'hook_sub': 'Edumente · con Lizzy Cardona',
+                'people': PEOPLE, 'acentos': acc,
+                'cierre': {'fondo': 'azul', 'l1': 'EPISODIO COMPLETO', 'l2': 'MUY PRONTO.', 'l3': 'Edumente · con Lizzy Cardona'}}
     if reel == 'reel1':
         t = word_time(reel, r'^Maktub')
         acc = [('chip', (chip('MAKTUB', VIOLETA, 46), t - .1, t + 3.0, 980))] if t else []
